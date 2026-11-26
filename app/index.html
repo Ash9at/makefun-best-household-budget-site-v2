@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家計簿コンパス — 家計の今が、ひと目でわかる</title>
+<meta name="description" content="収入・支出・予算・貯蓄ゴールを一つの画面に。ブラウザだけで動く、オフライン対応の家計簿サイトです。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/"><span class="brand-mark" aria-hidden="true">◎</span>家計簿コンパス</a>
+    <nav aria-label="主なページ">
+      <a href="#/">ダッシュボード</a>
+      <a href="#/ledger">取引台帳</a>
+      <a href="#/budgets">予算対実績</a>
+      <a href="#/charts">グラフ</a>
+      <a href="#/goals">貯蓄ゴール</a>
+      <a href="#/subs">請求・サブスク</a>
+    </nav>
+    <label class="currency-picker">表示通貨
+      <select id="currency" aria-label="表示通貨の切替">
+        <option value="JPY">JPY（円）</option>
+        <option value="USD">USD（ドル）</option>
+        <option value="EUR">EUR（ユーロ）</option>
+      </select>
+    </label>
+  </div>
+</header>
+<main id="view" class="page"></main>
+<footer class="site-footer">
+  <p id="rate-note"></p>
+  <p>家計簿コンパス — データはこのブラウザの中だけに保存されます（localStorage）。サーバーへの送信はありません。</p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
